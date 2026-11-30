@@ -1,0 +1,15 @@
+{
+  "name": "dataset-lint-vision",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "measure": "node scripts/measure.mjs",
+    "verify": "node scripts/verify-ui.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.10.3",
+    "playwright": "1.61.1"
+  }
+}

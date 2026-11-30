@@ -1,0 +1,18 @@
+Oxford-IIIT Pet
+Omkar M. Parkhi, Andrea Vedaldi, Andrew Zisserman, and C. V. Jawahar.
+Cats and Dogs, CVPR 2012. © Original photo owners.
+Dataset release and attribution: https://www.robots.ox.ac.uk/~vgg/data/pets/
+Creative Commons Attribution-ShareAlike 4.0 International:
+https://creativecommons.org/licenses/by-sa/4.0/
+The pet images have been cropped and matted with the published trimaps, resized,
+and composited over EuroSAT scenes. The adapted pet imagery and composites
+are shared under CC BY-SA 4.0. See manifest.json for source files.
+
+EuroSAT RGB
+Patrick Helber, Benjamin Bischke, Andreas Dengel, and Damian Borth.
+EuroSAT: A Novel Dataset and Deep Learning Benchmark for Land Use and Land
+Cover Classification. https://doi.org/10.5281/zenodo.7711810
+MIT license, reproduced in LICENSE-EuroSAT.txt.
+Contains modified Copernicus Sentinel data, processed by the EuroSAT authors
+and resized and optionally tone-matched for this demo. See manifest.json
+for source files.

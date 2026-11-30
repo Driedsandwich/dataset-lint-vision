@@ -1,0 +1,69 @@
+{
+  "project": "Dataset Lint Vision",
+  "repo_name": "dataset-lint-vision",
+  "palette": "violet-amber",
+  "max_file_bytes": 89117001,
+  "total_bytes": 123882531,
+  "files_over_100mb": [],
+  "screens": [
+    "screens/desktop-initial.png",
+    "screens/desktop-example.png",
+    "screens/mobile-initial.png",
+    "screens/mobile-example.png"
+  ],
+  "commands": [
+    {
+      "cmd": "npm ci --ignore-scripts --no-audit --no-fund --cache \"$TMPDIR/dataset-lint-npm-cache\"",
+      "rc": 0
+    },
+    {
+      "cmd": "npm run verify",
+      "rc": 0
+    },
+    {
+      "cmd": "node --check scripts/verify-ui.mjs && node --check scripts/serve.mjs && node --check scripts/record-benchmark.mjs",
+      "rc": 0
+    },
+    {
+      "cmd": "node --input-type=module - # subpath entry and asset MIME checks",
+      "rc": 0
+    },
+    {
+      "cmd": "python3 - # initial static asset path check",
+      "rc": 1
+    },
+    {
+      "cmd": "python3 - # corrected static asset path and checksum checks",
+      "rc": 0
+    },
+    {
+      "cmd": "python3 - # screenshot size and palette checks",
+      "rc": 0
+    },
+    {
+      "cmd": "node --input-type=module - # npm start without installed dependencies",
+      "rc": 0
+    },
+    {
+      "cmd": "node --input-type=module - # initial mobile table contrast probe",
+      "rc": 1
+    },
+    {
+      "cmd": "node \"$TMPDIR/dataset-lint-contrast/check.mjs\"",
+      "rc": 0
+    },
+    {
+      "cmd": "python3 - # final release inventory",
+      "rc": 0
+    }
+  ],
+  "limits": [
+    "The release check ran headless Chromium 156.0.8078.4 over localhost at /dataset-lint-vision/ without isolation headers. Mobile used emulation. Live GitHub Pages, physical phones, other browsers, and screen readers were unverified.",
+    "The bundled model is 89,117,001 bytes and loads from the same site. Timing depends on the device and connection.",
+    "The benchmark uses composited Oxford-IIIT pets on two EuroSAT scene types with aligned masks and overlapping training partitions. The verified local fixture used four images and two folds.",
+    "The Playwright-pinned browser was absent locally. The browser run used an installed Chromium through PLAYWRIGHT_CHROMIUM_EXECUTABLE.",
+    "The initial static checker resolved one manifest reference against the module directory and exited 1. The corrected check used the data directory and passed.",
+    "Axe could not read partially clipped mobile table cells. A follow-up using the recorded benchmark verified keyboard scrolling and computed the foreground and background contrast of all 42 cells in the first table. The initial follow-up could not resolve Playwright from moved dependencies. It ran with a normal node_modules layout in a temporary directory.",
+    "The core direct Oxford image download timed out. The public mirror supplied the images and the core checked the selected annotations against Oxford’s archive."
+  ]
+}

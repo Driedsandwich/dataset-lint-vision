@@ -1,0 +1,77 @@
+{
+  "healthy": {
+    "mean": {
+      "original": 0.975,
+      "hidden": 1,
+      "swapped": 0.975,
+      "hiddenDrop": -0.025,
+      "swapDrop": 0,
+      "color": 0.4833333333333333
+    },
+    "warnings": {
+      "vision": 0,
+      "color": 1,
+      "total": 5
+    },
+    "example": {
+      "key": "British_Shorthair_102/matched/0",
+      "label": "Cat",
+      "fold": 0,
+      "predictions": {
+        "original": "Cat",
+        "hidden": "Cat",
+        "swapped": "Cat"
+      }
+    }
+  },
+  "matched": {
+    "mean": {
+      "original": 0.95,
+      "hidden": 0.5,
+      "swapped": 0.05,
+      "hiddenDrop": 0.45,
+      "swapDrop": 0.9,
+      "color": 0.5
+    },
+    "warnings": {
+      "vision": 5,
+      "color": 0,
+      "total": 5
+    },
+    "example": {
+      "key": "British_Shorthair_102/matched/0",
+      "label": "Residential",
+      "fold": 0,
+      "predictions": {
+        "original": "Residential",
+        "hidden": "SeaLake",
+        "swapped": "SeaLake"
+      }
+    }
+  },
+  "natural": {
+    "mean": {
+      "original": 0.9833333333333332,
+      "hidden": 0.5,
+      "swapped": 0.016666666666666666,
+      "hiddenDrop": 0.4833333333333333,
+      "swapDrop": 0.9666666666666666,
+      "color": 0.875
+    },
+    "warnings": {
+      "vision": 5,
+      "color": 5,
+      "total": 5
+    },
+    "example": {
+      "key": "British_Shorthair_102/natural/0",
+      "label": "Residential",
+      "fold": 0,
+      "predictions": {
+        "original": "Residential",
+        "hidden": "SeaLake",
+        "swapped": "SeaLake"
+      }
+    }
+  }
+}

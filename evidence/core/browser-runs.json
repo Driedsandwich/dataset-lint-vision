@@ -1,0 +1,2330 @@
+{
+  "rounds": [
+    {
+      "datasets": [
+        {
+          "id": "healthy",
+          "title": "Healthy control",
+          "chance": 0.5,
+          "expectedWarning": false,
+          "images": 120,
+          "folds": [
+            {
+              "fold": 0,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.41666666666666663,
+                "correct": 10,
+                "total": 24,
+                "perLabel": {
+                  "Cat": {
+                    "correct": 4,
+                    "total": 12
+                  },
+                  "Dog": {
+                    "correct": 6,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": 0,
+              "swapDrop": 0,
+              "visionWarning": false,
+              "colorWarning": false
+            },
+            {
+              "fold": 1,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 0.9166666666666667,
+                  "correct": 22,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 10,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 0.9166666666666667,
+                  "correct": 22,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 10,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.5,
+                "correct": 12,
+                "total": 24,
+                "perLabel": {
+                  "Cat": {
+                    "correct": 6,
+                    "total": 12
+                  },
+                  "Dog": {
+                    "correct": 6,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": -0.08333333333333326,
+              "swapDrop": 0,
+              "visionWarning": false,
+              "colorWarning": false
+            },
+            {
+              "fold": 2,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 0.9583333333333333,
+                  "correct": 23,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 11,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 0.9583333333333333,
+                  "correct": 23,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 11,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.75,
+                "correct": 18,
+                "total": 24,
+                "perLabel": {
+                  "Cat": {
+                    "correct": 8,
+                    "total": 12
+                  },
+                  "Dog": {
+                    "correct": 10,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": -0.04166666666666674,
+              "swapDrop": 0,
+              "visionWarning": false,
+              "colorWarning": true
+            },
+            {
+              "fold": 3,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.3333333333333333,
+                "correct": 8,
+                "total": 24,
+                "perLabel": {
+                  "Cat": {
+                    "correct": 4,
+                    "total": 12
+                  },
+                  "Dog": {
+                    "correct": 4,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": 0,
+              "swapDrop": 0,
+              "visionWarning": false,
+              "colorWarning": false
+            },
+            {
+              "fold": 4,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.41666666666666663,
+                "correct": 10,
+                "total": 24,
+                "perLabel": {
+                  "Cat": {
+                    "correct": 8,
+                    "total": 12
+                  },
+                  "Dog": {
+                    "correct": 2,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": 0,
+              "swapDrop": 0,
+              "visionWarning": false,
+              "colorWarning": false
+            }
+          ],
+          "mean": {
+            "original": 0.975,
+            "hidden": 1,
+            "swapped": 0.975,
+            "hiddenDrop": -0.025,
+            "swapDrop": 0,
+            "color": 0.4833333333333333
+          },
+          "warnings": {
+            "vision": 0,
+            "color": 1,
+            "total": 5
+          }
+        },
+        {
+          "id": "matched",
+          "title": "Color-matched shortcut",
+          "chance": 0.5,
+          "expectedWarning": true,
+          "images": 120,
+          "folds": [
+            {
+              "fold": 0,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 0.5,
+                  "correct": 12,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 4,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 8,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 0,
+                  "correct": 0,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 0,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 0,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.5,
+                "correct": 12,
+                "total": 24,
+                "perLabel": {
+                  "Residential": {
+                    "correct": 12,
+                    "total": 12
+                  },
+                  "SeaLake": {
+                    "correct": 0,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": 0.5,
+              "swapDrop": 1,
+              "visionWarning": true,
+              "colorWarning": false
+            },
+            {
+              "fold": 1,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 0.9166666666666667,
+                  "correct": 22,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 10,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 0.5,
+                  "correct": 12,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 5,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 7,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 0.08333333333333333,
+                  "correct": 2,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 2,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 0,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.5,
+                "correct": 12,
+                "total": 24,
+                "perLabel": {
+                  "Residential": {
+                    "correct": 12,
+                    "total": 12
+                  },
+                  "SeaLake": {
+                    "correct": 0,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": 0.41666666666666674,
+              "swapDrop": 0.8333333333333334,
+              "visionWarning": true,
+              "colorWarning": false
+            },
+            {
+              "fold": 2,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 0.9166666666666667,
+                  "correct": 22,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 10,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 0.5,
+                  "correct": 12,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 5,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 7,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 0.08333333333333333,
+                  "correct": 2,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 2,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 0,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.5,
+                "correct": 12,
+                "total": 24,
+                "perLabel": {
+                  "Residential": {
+                    "correct": 12,
+                    "total": 12
+                  },
+                  "SeaLake": {
+                    "correct": 0,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": 0.41666666666666674,
+              "swapDrop": 0.8333333333333334,
+              "visionWarning": true,
+              "colorWarning": false
+            },
+            {
+              "fold": 3,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 0.9166666666666666,
+                  "correct": 22,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 11,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 11,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 0.5,
+                  "correct": 12,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 4,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 8,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 0.08333333333333333,
+                  "correct": 2,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 1,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 1,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.5,
+                "correct": 12,
+                "total": 24,
+                "perLabel": {
+                  "Residential": {
+                    "correct": 12,
+                    "total": 12
+                  },
+                  "SeaLake": {
+                    "correct": 0,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": 0.41666666666666663,
+              "swapDrop": 0.8333333333333333,
+              "visionWarning": true,
+              "colorWarning": false
+            },
+            {
+              "fold": 4,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 0.5,
+                  "correct": 12,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 3,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 9,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 0,
+                  "correct": 0,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 0,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 0,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.5,
+                "correct": 12,
+                "total": 24,
+                "perLabel": {
+                  "Residential": {
+                    "correct": 12,
+                    "total": 12
+                  },
+                  "SeaLake": {
+                    "correct": 0,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": 0.5,
+              "swapDrop": 1,
+              "visionWarning": true,
+              "colorWarning": false
+            }
+          ],
+          "mean": {
+            "original": 0.95,
+            "hidden": 0.5,
+            "swapped": 0.05,
+            "hiddenDrop": 0.45,
+            "swapDrop": 0.9,
+            "color": 0.5
+          },
+          "warnings": {
+            "vision": 5,
+            "color": 0,
+            "total": 5
+          }
+        },
+        {
+          "id": "natural",
+          "title": "Original-color shortcut",
+          "chance": 0.5,
+          "expectedWarning": true,
+          "images": 120,
+          "folds": [
+            {
+              "fold": 0,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 0.9583333333333333,
+                  "correct": 23,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 11,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 0.5,
+                  "correct": 12,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 0,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 0.041666666666666664,
+                  "correct": 1,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 0,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 1,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.9166666666666666,
+                "correct": 22,
+                "total": 24,
+                "perLabel": {
+                  "Residential": {
+                    "correct": 11,
+                    "total": 12
+                  },
+                  "SeaLake": {
+                    "correct": 11,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": 0.45833333333333326,
+              "swapDrop": 0.9166666666666666,
+              "visionWarning": true,
+              "colorWarning": true
+            },
+            {
+              "fold": 1,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 0.5,
+                  "correct": 12,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 0,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 0,
+                  "correct": 0,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 0,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 0,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.9166666666666667,
+                "correct": 22,
+                "total": 24,
+                "perLabel": {
+                  "Residential": {
+                    "correct": 12,
+                    "total": 12
+                  },
+                  "SeaLake": {
+                    "correct": 10,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": 0.5,
+              "swapDrop": 1,
+              "visionWarning": true,
+              "colorWarning": true
+            },
+            {
+              "fold": 2,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 0.5,
+                  "correct": 12,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 0,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 0,
+                  "correct": 0,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 0,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 0,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.8333333333333333,
+                "correct": 20,
+                "total": 24,
+                "perLabel": {
+                  "Residential": {
+                    "correct": 12,
+                    "total": 12
+                  },
+                  "SeaLake": {
+                    "correct": 8,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": 0.5,
+              "swapDrop": 1,
+              "visionWarning": true,
+              "colorWarning": true
+            },
+            {
+              "fold": 3,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 0.9583333333333333,
+                  "correct": 23,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 11,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 0.5,
+                  "correct": 12,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 0,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 0.041666666666666664,
+                  "correct": 1,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 0,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 1,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.75,
+                "correct": 18,
+                "total": 24,
+                "perLabel": {
+                  "Residential": {
+                    "correct": 12,
+                    "total": 12
+                  },
+                  "SeaLake": {
+                    "correct": 6,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": 0.45833333333333326,
+              "swapDrop": 0.9166666666666666,
+              "visionWarning": true,
+              "colorWarning": true
+            },
+            {
+              "fold": 4,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 0.5,
+                  "correct": 12,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 0,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 0,
+                  "correct": 0,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 0,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 0,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.9583333333333333,
+                "correct": 23,
+                "total": 24,
+                "perLabel": {
+                  "Residential": {
+                    "correct": 12,
+                    "total": 12
+                  },
+                  "SeaLake": {
+                    "correct": 11,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": 0.5,
+              "swapDrop": 1,
+              "visionWarning": true,
+              "colorWarning": true
+            }
+          ],
+          "mean": {
+            "original": 0.9833333333333332,
+            "hidden": 0.5,
+            "swapped": 0.016666666666666666,
+            "hiddenDrop": 0.4833333333333333,
+            "swapDrop": 0.9666666666666666,
+            "color": 0.875
+          },
+          "warnings": {
+            "vision": 5,
+            "color": 5,
+            "total": 5
+          }
+        }
+      ],
+      "matchedControl": {
+        "pairs": 60,
+        "maxRgbMeanDelta": 0,
+        "maxHistogramBinDelta": 0
+      },
+      "embeddings": 300,
+      "comparison": {
+        "passed": true,
+        "withAI": {
+          "correct": 10,
+          "total": 10
+        },
+        "withoutAI": {
+          "correct": 4,
+          "total": 10
+        }
+      },
+      "wasWarm": false,
+      "modelSeconds": 1.4640549999475478,
+      "seconds": 49.65565999996662,
+      "crossOriginIsolated": true
+    },
+    {
+      "datasets": [
+        {
+          "id": "healthy",
+          "title": "Healthy control",
+          "chance": 0.5,
+          "expectedWarning": false,
+          "images": 120,
+          "folds": [
+            {
+              "fold": 0,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.41666666666666663,
+                "correct": 10,
+                "total": 24,
+                "perLabel": {
+                  "Cat": {
+                    "correct": 4,
+                    "total": 12
+                  },
+                  "Dog": {
+                    "correct": 6,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": 0,
+              "swapDrop": 0,
+              "visionWarning": false,
+              "colorWarning": false
+            },
+            {
+              "fold": 1,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 0.9166666666666667,
+                  "correct": 22,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 10,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 0.9166666666666667,
+                  "correct": 22,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 10,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.5,
+                "correct": 12,
+                "total": 24,
+                "perLabel": {
+                  "Cat": {
+                    "correct": 6,
+                    "total": 12
+                  },
+                  "Dog": {
+                    "correct": 6,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": -0.08333333333333326,
+              "swapDrop": 0,
+              "visionWarning": false,
+              "colorWarning": false
+            },
+            {
+              "fold": 2,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 0.9583333333333333,
+                  "correct": 23,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 11,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 0.9583333333333333,
+                  "correct": 23,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 11,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.75,
+                "correct": 18,
+                "total": 24,
+                "perLabel": {
+                  "Cat": {
+                    "correct": 8,
+                    "total": 12
+                  },
+                  "Dog": {
+                    "correct": 10,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": -0.04166666666666674,
+              "swapDrop": 0,
+              "visionWarning": false,
+              "colorWarning": true
+            },
+            {
+              "fold": 3,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.3333333333333333,
+                "correct": 8,
+                "total": 24,
+                "perLabel": {
+                  "Cat": {
+                    "correct": 4,
+                    "total": 12
+                  },
+                  "Dog": {
+                    "correct": 4,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": 0,
+              "swapDrop": 0,
+              "visionWarning": false,
+              "colorWarning": false
+            },
+            {
+              "fold": 4,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Cat": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "Dog": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.41666666666666663,
+                "correct": 10,
+                "total": 24,
+                "perLabel": {
+                  "Cat": {
+                    "correct": 8,
+                    "total": 12
+                  },
+                  "Dog": {
+                    "correct": 2,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": 0,
+              "swapDrop": 0,
+              "visionWarning": false,
+              "colorWarning": false
+            }
+          ],
+          "mean": {
+            "original": 0.975,
+            "hidden": 1,
+            "swapped": 0.975,
+            "hiddenDrop": -0.025,
+            "swapDrop": 0,
+            "color": 0.4833333333333333
+          },
+          "warnings": {
+            "vision": 0,
+            "color": 1,
+            "total": 5
+          }
+        },
+        {
+          "id": "matched",
+          "title": "Color-matched shortcut",
+          "chance": 0.5,
+          "expectedWarning": true,
+          "images": 120,
+          "folds": [
+            {
+              "fold": 0,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 0.5,
+                  "correct": 12,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 4,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 8,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 0,
+                  "correct": 0,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 0,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 0,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.5,
+                "correct": 12,
+                "total": 24,
+                "perLabel": {
+                  "Residential": {
+                    "correct": 12,
+                    "total": 12
+                  },
+                  "SeaLake": {
+                    "correct": 0,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": 0.5,
+              "swapDrop": 1,
+              "visionWarning": true,
+              "colorWarning": false
+            },
+            {
+              "fold": 1,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 0.9166666666666667,
+                  "correct": 22,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 10,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 0.5,
+                  "correct": 12,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 5,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 7,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 0.08333333333333333,
+                  "correct": 2,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 2,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 0,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.5,
+                "correct": 12,
+                "total": 24,
+                "perLabel": {
+                  "Residential": {
+                    "correct": 12,
+                    "total": 12
+                  },
+                  "SeaLake": {
+                    "correct": 0,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": 0.41666666666666674,
+              "swapDrop": 0.8333333333333334,
+              "visionWarning": true,
+              "colorWarning": false
+            },
+            {
+              "fold": 2,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 0.9166666666666667,
+                  "correct": 22,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 10,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 0.5,
+                  "correct": 12,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 5,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 7,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 0.08333333333333333,
+                  "correct": 2,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 2,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 0,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.5,
+                "correct": 12,
+                "total": 24,
+                "perLabel": {
+                  "Residential": {
+                    "correct": 12,
+                    "total": 12
+                  },
+                  "SeaLake": {
+                    "correct": 0,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": 0.41666666666666674,
+              "swapDrop": 0.8333333333333334,
+              "visionWarning": true,
+              "colorWarning": false
+            },
+            {
+              "fold": 3,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 0.9166666666666666,
+                  "correct": 22,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 11,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 11,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 0.5,
+                  "correct": 12,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 4,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 8,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 0.08333333333333333,
+                  "correct": 2,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 1,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 1,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.5,
+                "correct": 12,
+                "total": 24,
+                "perLabel": {
+                  "Residential": {
+                    "correct": 12,
+                    "total": 12
+                  },
+                  "SeaLake": {
+                    "correct": 0,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": 0.41666666666666663,
+              "swapDrop": 0.8333333333333333,
+              "visionWarning": true,
+              "colorWarning": false
+            },
+            {
+              "fold": 4,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 0.5,
+                  "correct": 12,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 3,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 9,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 0,
+                  "correct": 0,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 0,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 0,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.5,
+                "correct": 12,
+                "total": 24,
+                "perLabel": {
+                  "Residential": {
+                    "correct": 12,
+                    "total": 12
+                  },
+                  "SeaLake": {
+                    "correct": 0,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": 0.5,
+              "swapDrop": 1,
+              "visionWarning": true,
+              "colorWarning": false
+            }
+          ],
+          "mean": {
+            "original": 0.95,
+            "hidden": 0.5,
+            "swapped": 0.05,
+            "hiddenDrop": 0.45,
+            "swapDrop": 0.9,
+            "color": 0.5
+          },
+          "warnings": {
+            "vision": 5,
+            "color": 0,
+            "total": 5
+          }
+        },
+        {
+          "id": "natural",
+          "title": "Original-color shortcut",
+          "chance": 0.5,
+          "expectedWarning": true,
+          "images": 120,
+          "folds": [
+            {
+              "fold": 0,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 0.9583333333333333,
+                  "correct": 23,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 11,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 0.5,
+                  "correct": 12,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 0,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 0.041666666666666664,
+                  "correct": 1,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 0,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 1,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.9166666666666666,
+                "correct": 22,
+                "total": 24,
+                "perLabel": {
+                  "Residential": {
+                    "correct": 11,
+                    "total": 12
+                  },
+                  "SeaLake": {
+                    "correct": 11,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": 0.45833333333333326,
+              "swapDrop": 0.9166666666666666,
+              "visionWarning": true,
+              "colorWarning": true
+            },
+            {
+              "fold": 1,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 0.5,
+                  "correct": 12,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 0,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 0,
+                  "correct": 0,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 0,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 0,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.9166666666666667,
+                "correct": 22,
+                "total": 24,
+                "perLabel": {
+                  "Residential": {
+                    "correct": 12,
+                    "total": 12
+                  },
+                  "SeaLake": {
+                    "correct": 10,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": 0.5,
+              "swapDrop": 1,
+              "visionWarning": true,
+              "colorWarning": true
+            },
+            {
+              "fold": 2,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 0.5,
+                  "correct": 12,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 0,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 0,
+                  "correct": 0,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 0,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 0,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.8333333333333333,
+                "correct": 20,
+                "total": 24,
+                "perLabel": {
+                  "Residential": {
+                    "correct": 12,
+                    "total": 12
+                  },
+                  "SeaLake": {
+                    "correct": 8,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": 0.5,
+              "swapDrop": 1,
+              "visionWarning": true,
+              "colorWarning": true
+            },
+            {
+              "fold": 3,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 0.9583333333333333,
+                  "correct": 23,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 11,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 0.5,
+                  "correct": 12,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 0,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 0.041666666666666664,
+                  "correct": 1,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 0,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 1,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.75,
+                "correct": 18,
+                "total": 24,
+                "perLabel": {
+                  "Residential": {
+                    "correct": 12,
+                    "total": 12
+                  },
+                  "SeaLake": {
+                    "correct": 6,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": 0.45833333333333326,
+              "swapDrop": 0.9166666666666666,
+              "visionWarning": true,
+              "colorWarning": true
+            },
+            {
+              "fold": 4,
+              "train": 96,
+              "test": 24,
+              "vision": {
+                "original": {
+                  "balancedAccuracy": 1,
+                  "correct": 24,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 12,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "hidden": {
+                  "balancedAccuracy": 0.5,
+                  "correct": 12,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 0,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 12,
+                      "total": 12
+                    }
+                  }
+                },
+                "swapped": {
+                  "balancedAccuracy": 0,
+                  "correct": 0,
+                  "total": 24,
+                  "perLabel": {
+                    "Residential": {
+                      "correct": 0,
+                      "total": 12
+                    },
+                    "SeaLake": {
+                      "correct": 0,
+                      "total": 12
+                    }
+                  }
+                }
+              },
+              "color": {
+                "balancedAccuracy": 0.9583333333333333,
+                "correct": 23,
+                "total": 24,
+                "perLabel": {
+                  "Residential": {
+                    "correct": 12,
+                    "total": 12
+                  },
+                  "SeaLake": {
+                    "correct": 11,
+                    "total": 12
+                  }
+                }
+              },
+              "hiddenDrop": 0.5,
+              "swapDrop": 1,
+              "visionWarning": true,
+              "colorWarning": true
+            }
+          ],
+          "mean": {
+            "original": 0.9833333333333332,
+            "hidden": 0.5,
+            "swapped": 0.016666666666666666,
+            "hiddenDrop": 0.4833333333333333,
+            "swapDrop": 0.9666666666666666,
+            "color": 0.875
+          },
+          "warnings": {
+            "vision": 5,
+            "color": 5,
+            "total": 5
+          }
+        }
+      ],
+      "matchedControl": {
+        "pairs": 60,
+        "maxRgbMeanDelta": 0,
+        "maxHistogramBinDelta": 0
+      },
+      "embeddings": 300,
+      "comparison": {
+        "passed": true,
+        "withAI": {
+          "correct": 10,
+          "total": 10
+        },
+        "withoutAI": {
+          "correct": 4,
+          "total": 10
+        }
+      },
+      "wasWarm": true,
+      "modelSeconds": 0,
+      "seconds": 46.25354000002146,
+      "crossOriginIsolated": true
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "browser": "156.0.8078.4",
+  "node": "v26.13.0",
+  "hardwareConcurrency": 4,
+  "modelRequest": {
+    "path": "/models/Xenova/clip-vit-base-patch32/onnx/vision_model_quantized.onnx",
+    "count": 1,
+    "bytes": 89117001,
+    "status": {
+      "200": 1
+    }
+  },
+  "servedResponses": 623
+}

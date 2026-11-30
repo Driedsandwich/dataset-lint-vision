@@ -1,0 +1,1506 @@
+{
+  "seed": "dataset-lint-vision-v1",
+  "side": 224,
+  "groups": [
+    {
+      "id": "British_Shorthair_102",
+      "fold": 0,
+      "species": "Cat",
+      "foreground": "subjects/British_Shorthair_102.png",
+      "source": "images/British_Shorthair_102.jpg",
+      "sha256": "e0da4848528babeb15a39e661edf854f8350c4f3a515601f8472da7608a7bee8",
+      "trimap": "annotations/trimaps/British_Shorthair_102.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_1033.jpg",
+          "sha256": "9d939def8991efe3cb60d458149726370a6574ba97aa6eea9268342abfa4431c",
+          "natural": "scenes/Residential_1033.png",
+          "matched": "scenes/Residential_1033-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_1043.jpg",
+          "sha256": "ebf19a06d246856a9285c2429d491fa9836c644039af7737af521ec8bf144f68",
+          "natural": "scenes/SeaLake_1043.png",
+          "matched": "scenes/SeaLake_1043-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "yorkshire_terrier_182",
+      "fold": 0,
+      "species": "Dog",
+      "foreground": "subjects/yorkshire_terrier_182.png",
+      "source": "images/yorkshire_terrier_182.jpg",
+      "sha256": "5f3b51783e4d3eddcd5a0b7aeeab06ac780c2e85ccbdcf0ba8fef60cdc4bafb9",
+      "trimap": "annotations/trimaps/yorkshire_terrier_182.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_2048.jpg",
+          "sha256": "47391b4695bf66afc3aff693e27ef71ab1fc35036b69eb32e025571a3459237a",
+          "natural": "scenes/Residential_2048.png",
+          "matched": "scenes/Residential_2048-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_2874.jpg",
+          "sha256": "0b2fd93bf584b2e1339d63d6a8be400ad138cfff3f9366141d2856c79571ad41",
+          "natural": "scenes/SeaLake_2874.png",
+          "matched": "scenes/SeaLake_2874-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "Birman_13",
+      "fold": 0,
+      "species": "Cat",
+      "foreground": "subjects/Birman_13.png",
+      "source": "images/Birman_13.jpg",
+      "sha256": "0912884954f4b0e26ca7fbf323bf2fb75fc685ae910da04cb8696a76b993a7b7",
+      "trimap": "annotations/trimaps/Birman_13.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_2685.jpg",
+          "sha256": "e76a1228f62f6af9a3f6e18ce042229b19a0b64aad6cf7f1f6c7fa9b5f38e291",
+          "natural": "scenes/Residential_2685.png",
+          "matched": "scenes/Residential_2685-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_242.jpg",
+          "sha256": "874d624fe4f5992ee9eb0f6cb17d9d78b22ce90ad235ecacfa3e665a658440c8",
+          "natural": "scenes/SeaLake_242.png",
+          "matched": "scenes/SeaLake_242-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "german_shorthaired_115",
+      "fold": 0,
+      "species": "Dog",
+      "foreground": "subjects/german_shorthaired_115.png",
+      "source": "images/german_shorthaired_115.jpg",
+      "sha256": "6b24a1709bfa4c245bd9039bdd8b1046cb9dc9af21b27ae6f2aac6dfb1f85507",
+      "trimap": "annotations/trimaps/german_shorthaired_115.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_2169.jpg",
+          "sha256": "e3c861539a2819e8475267f7ae79706d658aa93e615d096fc02d90e5a1269abe",
+          "natural": "scenes/Residential_2169.png",
+          "matched": "scenes/Residential_2169-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_1736.jpg",
+          "sha256": "c7681adb8b14ec0267f5abdc89bafa329ea62223f14b990dcbb27ebe1eedcf8f",
+          "natural": "scenes/SeaLake_1736.png",
+          "matched": "scenes/SeaLake_1736-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "Ragdoll_33",
+      "fold": 0,
+      "species": "Cat",
+      "foreground": "subjects/Ragdoll_33.png",
+      "source": "images/Ragdoll_33.jpg",
+      "sha256": "b26a543edbc5a8e9f7c25cf2494dae51d5a8e2152fa3bbd10bd081ddf065e970",
+      "trimap": "annotations/trimaps/Ragdoll_33.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_561.jpg",
+          "sha256": "429a0a6a60b25cd7bb0732c74c59b4925a9867534a2e89d409a118c51b18855c",
+          "natural": "scenes/Residential_561.png",
+          "matched": "scenes/Residential_561-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_2528.jpg",
+          "sha256": "bb0a04cdb19d20aeeeced2f615eaf6dd7736d8c4cf8aeed00f4dc5eab7b83564",
+          "natural": "scenes/SeaLake_2528.png",
+          "matched": "scenes/SeaLake_2528-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "boxer_92",
+      "fold": 0,
+      "species": "Dog",
+      "foreground": "subjects/boxer_92.png",
+      "source": "images/boxer_92.jpg",
+      "sha256": "d06a19a73bc0f1004af1f46789c6055937ed1fa9729fa5ce14aec6b9d8927388",
+      "trimap": "annotations/trimaps/boxer_92.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_2656.jpg",
+          "sha256": "68f613e29bf3dc48be9cd774aa68707e48fd8cf89603260f3d960d38690a09e7",
+          "natural": "scenes/Residential_2656.png",
+          "matched": "scenes/Residential_2656-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_945.jpg",
+          "sha256": "644ac6bde7c6c89923fe2463e681ff05f5547243cfc691f0ca017b7c4b12a428",
+          "natural": "scenes/SeaLake_945.png",
+          "matched": "scenes/SeaLake_945-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "Siamese_185",
+      "fold": 0,
+      "species": "Cat",
+      "foreground": "subjects/Siamese_185.png",
+      "source": "images/Siamese_185.jpg",
+      "sha256": "7ee1cf3d89c63e4174b4cf820b8da3ab42be6b673da7ee0682a1e433ccd5e022",
+      "trimap": "annotations/trimaps/Siamese_185.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_2548.jpg",
+          "sha256": "dcf3fad731e197390c002620cd5dcd2ca9626418cf6265de8b5814de56f2c568",
+          "natural": "scenes/Residential_2548.png",
+          "matched": "scenes/Residential_2548-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_1647.jpg",
+          "sha256": "1cdbf9ac4560a8e03c3ccec327e5c933a4f6e97ecc68b4b4edd332f470b73ce2",
+          "natural": "scenes/SeaLake_1647.png",
+          "matched": "scenes/SeaLake_1647-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "scottish_terrier_98",
+      "fold": 0,
+      "species": "Dog",
+      "foreground": "subjects/scottish_terrier_98.png",
+      "source": "images/scottish_terrier_98.jpg",
+      "sha256": "472fb89588acbd650211952d0662d1b948a161632c6e4cc8451df284b398c705",
+      "trimap": "annotations/trimaps/scottish_terrier_98.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_2716.jpg",
+          "sha256": "36a03e02f9f8907231d8acce4fc079fcf8435e3944579d2687fbe0d4e32835f3",
+          "natural": "scenes/Residential_2716.png",
+          "matched": "scenes/Residential_2716-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_587.jpg",
+          "sha256": "fc8102243053ddf5bf9e94b20356bb9ec6b0cd87c92fdcb9f3032e90f33a421f",
+          "natural": "scenes/SeaLake_587.png",
+          "matched": "scenes/SeaLake_587-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "Bombay_72",
+      "fold": 0,
+      "species": "Cat",
+      "foreground": "subjects/Bombay_72.png",
+      "source": "images/Bombay_72.jpg",
+      "sha256": "7205d79ab6f2aa98758bfce8bd788b79fe1a158d4ba77721f30d4a706ef70d17",
+      "trimap": "annotations/trimaps/Bombay_72.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_12.jpg",
+          "sha256": "368428385ce2c8509457c5d9a65b9549fcad1c655ffa88833d583a2e9e58353e",
+          "natural": "scenes/Residential_12.png",
+          "matched": "scenes/Residential_12-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_434.jpg",
+          "sha256": "71c8b1d8eb0c1d0503f04c0cb41505b0ac8282edcf8222071f4c7e94390d7917",
+          "natural": "scenes/SeaLake_434.png",
+          "matched": "scenes/SeaLake_434-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "miniature_pinscher_117",
+      "fold": 0,
+      "species": "Dog",
+      "foreground": "subjects/miniature_pinscher_117.png",
+      "source": "images/miniature_pinscher_117.jpg",
+      "sha256": "ce2982dca63e0ea58e62dbc8df3d1210dd0b9cf3c83215e12b923996089bd540",
+      "trimap": "annotations/trimaps/miniature_pinscher_117.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_1546.jpg",
+          "sha256": "42dbfb270ef1a6d29fa148e380d94954b080f7cb1ed8bcfc57f33ba9a025ffe4",
+          "natural": "scenes/Residential_1546.png",
+          "matched": "scenes/Residential_1546-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_1627.jpg",
+          "sha256": "0b9bedca426f59c9a8f21fb97a807972e8ee3f5db8ee4c2c721bc235238698d0",
+          "natural": "scenes/SeaLake_1627.png",
+          "matched": "scenes/SeaLake_1627-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "Sphynx_173",
+      "fold": 0,
+      "species": "Cat",
+      "foreground": "subjects/Sphynx_173.png",
+      "source": "images/Sphynx_173.jpg",
+      "sha256": "7e1ad3e5b0e1dc94668a64b34909cf2131a1ec553d8d22520edb0442a020b833",
+      "trimap": "annotations/trimaps/Sphynx_173.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_640.jpg",
+          "sha256": "fa2071e81e227b8b35bf85bae2f9601c1378844eb2e5af6b7b41e0a3369a139e",
+          "natural": "scenes/Residential_640.png",
+          "matched": "scenes/Residential_640-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_96.jpg",
+          "sha256": "5f6feb131694e182c56c0ce966c0d42eb3f0e3d94f8be605acf5a300074e54fe",
+          "natural": "scenes/SeaLake_96.png",
+          "matched": "scenes/SeaLake_96-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "leonberger_116",
+      "fold": 0,
+      "species": "Dog",
+      "foreground": "subjects/leonberger_116.png",
+      "source": "images/leonberger_116.jpg",
+      "sha256": "fbc44d680236437ea0c99566864f8574eaf8abd7e10ec7aa7abeed01da19d5b1",
+      "trimap": "annotations/trimaps/leonberger_116.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_1724.jpg",
+          "sha256": "831da42b1cd3d8353021f92d25af441bebac8fdeac8d5b16e0613be4c2475e54",
+          "natural": "scenes/Residential_1724.png",
+          "matched": "scenes/Residential_1724-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_106.jpg",
+          "sha256": "41495b61706f1eefffd1f61d052c9fa78ddce9694e08370eaa95dddef39cee84",
+          "natural": "scenes/SeaLake_106.png",
+          "matched": "scenes/SeaLake_106-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "Egyptian_Mau_218",
+      "fold": 1,
+      "species": "Cat",
+      "foreground": "subjects/Egyptian_Mau_218.png",
+      "source": "images/Egyptian_Mau_218.jpg",
+      "sha256": "153a45f160a27d912d1f3adbf7c6e99044925bd842627e5a27e2164241d0af60",
+      "trimap": "annotations/trimaps/Egyptian_Mau_218.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_787.jpg",
+          "sha256": "aac5f8042b714601e164a3dfa73281afcf9a14f264d316c57ede3f95eeecbeca",
+          "natural": "scenes/Residential_787.png",
+          "matched": "scenes/Residential_787-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_2106.jpg",
+          "sha256": "1bb4d00f0e62e55934268f836f23681a133218f06ce181ee7e14c99bf67493e7",
+          "natural": "scenes/SeaLake_2106.png",
+          "matched": "scenes/SeaLake_2106-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "keeshond_151",
+      "fold": 1,
+      "species": "Dog",
+      "foreground": "subjects/keeshond_151.png",
+      "source": "images/keeshond_151.jpg",
+      "sha256": "26b9b8b7c52d29797f66525855e73d6193cb39bb52f57cd8df876c9e9f846932",
+      "trimap": "annotations/trimaps/keeshond_151.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_2917.jpg",
+          "sha256": "d0dbe7073fbdb9526998fb3d34fc0322f81d02a535d69272bcfb35e4663d03c8",
+          "natural": "scenes/Residential_2917.png",
+          "matched": "scenes/Residential_2917-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_59.jpg",
+          "sha256": "c41b92437a6bd5113428c80c72421ab23b54a610362e8023002b94cbd6bdfb7c",
+          "natural": "scenes/SeaLake_59.png",
+          "matched": "scenes/SeaLake_59-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "Maine_Coon_70",
+      "fold": 1,
+      "species": "Cat",
+      "foreground": "subjects/Maine_Coon_70.png",
+      "source": "images/Maine_Coon_70.jpg",
+      "sha256": "da4765a97b895f457bd1f16a1274197ce0fdc11521e8f9f264398e895a9aa56f",
+      "trimap": "annotations/trimaps/Maine_Coon_70.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_1467.jpg",
+          "sha256": "b180dd2b44699cb3129c1fe49c8fa278e294abbdf72967f272b8291f4c861707",
+          "natural": "scenes/Residential_1467.png",
+          "matched": "scenes/Residential_1467-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_1101.jpg",
+          "sha256": "6ae30cfdd347aecfdadb9e2d2db5d6ec12e8f1ed6311bf30f7f5bb73e34cc3db",
+          "natural": "scenes/SeaLake_1101.png",
+          "matched": "scenes/SeaLake_1101-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "wheaten_terrier_20",
+      "fold": 1,
+      "species": "Dog",
+      "foreground": "subjects/wheaten_terrier_20.png",
+      "source": "images/wheaten_terrier_20.jpg",
+      "sha256": "a5d41556e2ccf9c28c58dcc30d5f2e7a9c122f331eb398b0c5797939938e82e2",
+      "trimap": "annotations/trimaps/wheaten_terrier_20.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_1097.jpg",
+          "sha256": "281d4aebad25fbd6f067e675eb4c47571c92c81e239c9c125624b8497652fd06",
+          "natural": "scenes/Residential_1097.png",
+          "matched": "scenes/Residential_1097-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_1656.jpg",
+          "sha256": "72b1f6aed966b41d336f755324b3df4152997d336d8073e01f576135ec308f86",
+          "natural": "scenes/SeaLake_1656.png",
+          "matched": "scenes/SeaLake_1656-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "Russian_Blue_120",
+      "fold": 1,
+      "species": "Cat",
+      "foreground": "subjects/Russian_Blue_120.png",
+      "source": "images/Russian_Blue_120.jpg",
+      "sha256": "a175f88c0bb2dbb6f3c7116421dc2a0819fd00f99aef05dd840271c6d27d7e5b",
+      "trimap": "annotations/trimaps/Russian_Blue_120.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_1930.jpg",
+          "sha256": "77647f700ff06cf94291696db3ea1b84423ebe348c9c6441dfc57a673ed1a11f",
+          "natural": "scenes/Residential_1930.png",
+          "matched": "scenes/Residential_1930-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_1846.jpg",
+          "sha256": "cde6957242ac86c17667e4cefc7517093b02014a2b4113bb4901f21f4803a735",
+          "natural": "scenes/SeaLake_1846.png",
+          "matched": "scenes/SeaLake_1846-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "english_setter_156",
+      "fold": 1,
+      "species": "Dog",
+      "foreground": "subjects/english_setter_156.png",
+      "source": "images/english_setter_156.jpg",
+      "sha256": "86847363f86e85cc52a0a2dbc1db0f8d30d307d17f35dcdcc76361a61195aca1",
+      "trimap": "annotations/trimaps/english_setter_156.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_2740.jpg",
+          "sha256": "87a6063ded441d02ae6dcb1e3329880d5aa8ce9d64cbcce6e51506f3fc7a81ae",
+          "natural": "scenes/Residential_2740.png",
+          "matched": "scenes/Residential_2740-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_2730.jpg",
+          "sha256": "e55ba9f534d5505c9ad5e0bb2bfde900d984e8402d2f76f1c98441223c6040f2",
+          "natural": "scenes/SeaLake_2730.png",
+          "matched": "scenes/SeaLake_2730-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "Abyssinian_185",
+      "fold": 1,
+      "species": "Cat",
+      "foreground": "subjects/Abyssinian_185.png",
+      "source": "images/Abyssinian_185.jpg",
+      "sha256": "1e6b2cf2908475d786cd57e4d017f6ca5fadf4c8fff44faaa2c754fea7d4036a",
+      "trimap": "annotations/trimaps/Abyssinian_185.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_542.jpg",
+          "sha256": "5a631f337987f228be53b5e96ab1dcc2bf9b90d57b431a4f4c00947742fcc00f",
+          "natural": "scenes/Residential_542.png",
+          "matched": "scenes/Residential_542-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_975.jpg",
+          "sha256": "c7c13fe2bbb07a54eb364c78908aee265048ab26534867ae96da675951c2e1f6",
+          "natural": "scenes/SeaLake_975.png",
+          "matched": "scenes/SeaLake_975-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "pug_184",
+      "fold": 1,
+      "species": "Dog",
+      "foreground": "subjects/pug_184.png",
+      "source": "images/pug_184.jpg",
+      "sha256": "ae3f06013236f0bd6c2450a6cbee2bf208e138ea9913061b82fd3de8732d17ec",
+      "trimap": "annotations/trimaps/pug_184.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_1710.jpg",
+          "sha256": "ae2bdada5fbddcb7446fd142369ebecbab40915c22ad318483981b1936053d2c",
+          "natural": "scenes/Residential_1710.png",
+          "matched": "scenes/Residential_1710-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_2235.jpg",
+          "sha256": "d2d19c3102b9fe088c1008bf6542d215835efa966f875b9a41c1a139489a2965",
+          "natural": "scenes/SeaLake_2235.png",
+          "matched": "scenes/SeaLake_2235-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "Bengal_171",
+      "fold": 1,
+      "species": "Cat",
+      "foreground": "subjects/Bengal_171.png",
+      "source": "images/Bengal_171.jpg",
+      "sha256": "21db6bff64181203a5087c46a6b39377888124d775aeffb4bc0b4e5d7e1e1a6e",
+      "trimap": "annotations/trimaps/Bengal_171.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_1599.jpg",
+          "sha256": "e0bfa3a5197f98a61bb36ab05f1c08a1a743b9c883216f571546390b7a0c180b",
+          "natural": "scenes/Residential_1599.png",
+          "matched": "scenes/Residential_1599-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_1266.jpg",
+          "sha256": "1b0dd0942e54db50d1e52c6e65a05042beb48fb6cfe6caf53c6ebe289e0cea59",
+          "natural": "scenes/SeaLake_1266.png",
+          "matched": "scenes/SeaLake_1266-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "staffordshire_bull_terrier_201",
+      "fold": 1,
+      "species": "Dog",
+      "foreground": "subjects/staffordshire_bull_terrier_201.png",
+      "source": "images/staffordshire_bull_terrier_201.jpg",
+      "sha256": "ac2422671dbed94f5b750ac8165147b8d957d3ba7ee3ddd3903a7a3f785c1874",
+      "trimap": "annotations/trimaps/staffordshire_bull_terrier_201.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_2054.jpg",
+          "sha256": "bb160a03e8e405a7cfc9f618de036448cb5914e475a01b962cbc5a3f201a682a",
+          "natural": "scenes/Residential_2054.png",
+          "matched": "scenes/Residential_2054-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_269.jpg",
+          "sha256": "2d39dabee7517da2c2ada5e39f7fc284eaa0e7a1dae4af1d425bd26c449b911b",
+          "natural": "scenes/SeaLake_269.png",
+          "matched": "scenes/SeaLake_269-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "Persian_16",
+      "fold": 1,
+      "species": "Cat",
+      "foreground": "subjects/Persian_16.png",
+      "source": "images/Persian_16.jpg",
+      "sha256": "137f9c56651293e09630250020995ab4d16011e0fd3d1a1c1aaa88c4ff027c57",
+      "trimap": "annotations/trimaps/Persian_16.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_1823.jpg",
+          "sha256": "038677d139eeea93c997238f7007ddc18534e88ad78ac25c3f18f2c2d1d2c4b0",
+          "natural": "scenes/Residential_1823.png",
+          "matched": "scenes/Residential_1823-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_2222.jpg",
+          "sha256": "f9645844c6dacaa245c52e3e7288421763d01d787f588066938f98728fc62dc7",
+          "natural": "scenes/SeaLake_2222.png",
+          "matched": "scenes/SeaLake_2222-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "american_pit_bull_terrier_135",
+      "fold": 1,
+      "species": "Dog",
+      "foreground": "subjects/american_pit_bull_terrier_135.png",
+      "source": "images/american_pit_bull_terrier_135.jpg",
+      "sha256": "b818a8273aa30f70a627d815e091271eae16cf93ae360f85bccd3e0d1fec3003",
+      "trimap": "annotations/trimaps/american_pit_bull_terrier_135.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_804.jpg",
+          "sha256": "7e20d0565ecdf8cb47296ed821f64a98dae6f8cb7fa54c55fe7f0c30b0c6b714",
+          "natural": "scenes/Residential_804.png",
+          "matched": "scenes/Residential_804-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_2851.jpg",
+          "sha256": "1005a3eeea38b1e9fec9e719148b5451113fcfa2fbbccfedb64dedb5beaf4f58",
+          "natural": "scenes/SeaLake_2851.png",
+          "matched": "scenes/SeaLake_2851-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "British_Shorthair_103",
+      "fold": 2,
+      "species": "Cat",
+      "foreground": "subjects/British_Shorthair_103.png",
+      "source": "images/British_Shorthair_103.jpg",
+      "sha256": "8a49f10a2754525811ab021995d9dc0477933d3cd77fce52441a9356ad125d36",
+      "trimap": "annotations/trimaps/British_Shorthair_103.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_2749.jpg",
+          "sha256": "0d05033a303a2ef63fb715259d8ae090889a4dcdd54d93b9a57a84ca2e9b945b",
+          "natural": "scenes/Residential_2749.png",
+          "matched": "scenes/Residential_2749-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_1216.jpg",
+          "sha256": "eacf44d308cedf63a67fc8d3f13ad46d203df39fb1597a5ce5aea2a666ec058d",
+          "natural": "scenes/SeaLake_1216.png",
+          "matched": "scenes/SeaLake_1216-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "basset_hound_65",
+      "fold": 2,
+      "species": "Dog",
+      "foreground": "subjects/basset_hound_65.png",
+      "source": "images/basset_hound_65.jpg",
+      "sha256": "c2f16325fe01e847ece34d2f7054fde917373acae5052c2d02167290d2dfa2d9",
+      "trimap": "annotations/trimaps/basset_hound_65.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_2522.jpg",
+          "sha256": "c5737b7819e922087bd4e578f57f4d229c7ecda210e2d04b6842fc393e41e3d4",
+          "natural": "scenes/Residential_2522.png",
+          "matched": "scenes/Residential_2522-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_1133.jpg",
+          "sha256": "c794012f7859507840c7c4873127e31c5d43bc698055132d9797856c75eb81c3",
+          "natural": "scenes/SeaLake_1133.png",
+          "matched": "scenes/SeaLake_1133-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "Birman_54",
+      "fold": 2,
+      "species": "Cat",
+      "foreground": "subjects/Birman_54.png",
+      "source": "images/Birman_54.jpg",
+      "sha256": "75c3df8830308e90e9552835630f1e45b8a0e5b2e645291108bf067636e1c771",
+      "trimap": "annotations/trimaps/Birman_54.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_2703.jpg",
+          "sha256": "7eb57777080a0cf40017209d35866a66f00f6ccefd48ac2508fafcb92f1ecf6c",
+          "natural": "scenes/Residential_2703.png",
+          "matched": "scenes/Residential_2703-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_691.jpg",
+          "sha256": "9ca22759b0c2462c858c7f2121010b7a1d1941a08fb45a0209070c98ee8163dc",
+          "natural": "scenes/SeaLake_691.png",
+          "matched": "scenes/SeaLake_691-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "saint_bernard_121",
+      "fold": 2,
+      "species": "Dog",
+      "foreground": "subjects/saint_bernard_121.png",
+      "source": "images/saint_bernard_121.jpg",
+      "sha256": "6503b040a8a4d430ff50f5f871473edd73cae7eac08f65961e8137e1a43a8f03",
+      "trimap": "annotations/trimaps/saint_bernard_121.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_1450.jpg",
+          "sha256": "0b135ab087a9ef088b9ed26783a8afb3963a24cd622de4386414bd88cc23c042",
+          "natural": "scenes/Residential_1450.png",
+          "matched": "scenes/Residential_1450-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_506.jpg",
+          "sha256": "bc83b859d8d47a71a091a144a50c0663e9bcbecf627d8f09b190726b1a6c3e78",
+          "natural": "scenes/SeaLake_506.png",
+          "matched": "scenes/SeaLake_506-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "Ragdoll_97",
+      "fold": 2,
+      "species": "Cat",
+      "foreground": "subjects/Ragdoll_97.png",
+      "source": "images/Ragdoll_97.jpg",
+      "sha256": "4864617d942819083791ac92e4d150191c2511714772b01edd3723648388f902",
+      "trimap": "annotations/trimaps/Ragdoll_97.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_2249.jpg",
+          "sha256": "1f2d81eff95baf19a29beee79cef8dbe988fa9a48dbdd98be699e6436e9c8984",
+          "natural": "scenes/Residential_2249.png",
+          "matched": "scenes/Residential_2249-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_1856.jpg",
+          "sha256": "421a7ff31b4ba11ce7d7dcd35d8139c473341c84e3aa026f3322ac6d5f53b977",
+          "natural": "scenes/SeaLake_1856.png",
+          "matched": "scenes/SeaLake_1856-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "beagle_60",
+      "fold": 2,
+      "species": "Dog",
+      "foreground": "subjects/beagle_60.png",
+      "source": "images/beagle_60.jpg",
+      "sha256": "7c16faf4afb34ec462a62a4668c90c8c7bcb436b59323cbbe94d7920f4529c96",
+      "trimap": "annotations/trimaps/beagle_60.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_2418.jpg",
+          "sha256": "15823a0e1d2239e21dfba1e2399c1c4cab4c0aa082ae932efc5d91c092b69061",
+          "natural": "scenes/Residential_2418.png",
+          "matched": "scenes/Residential_2418-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_1987.jpg",
+          "sha256": "2194467b121dd5c7349429f63705ab49f3f3d848ead6fb8d211189e3a747855e",
+          "natural": "scenes/SeaLake_1987.png",
+          "matched": "scenes/SeaLake_1987-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "Siamese_44",
+      "fold": 2,
+      "species": "Cat",
+      "foreground": "subjects/Siamese_44.png",
+      "source": "images/Siamese_44.jpg",
+      "sha256": "0e459d8dbff5157e65d68dcb3b359e161bd7167959ee209fd1403cd8882100a0",
+      "trimap": "annotations/trimaps/Siamese_44.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_1340.jpg",
+          "sha256": "c53d65571883f5241b8418f4179dcfe7c880089d48a5e2f762652c0929d2461b",
+          "natural": "scenes/Residential_1340.png",
+          "matched": "scenes/Residential_1340-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_1332.jpg",
+          "sha256": "01ab5608a851c2e276ddd51a07dcbe7a80f6c35f52061aa0ddbd5afa72f518ad",
+          "natural": "scenes/SeaLake_1332.png",
+          "matched": "scenes/SeaLake_1332-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "shiba_inu_147",
+      "fold": 2,
+      "species": "Dog",
+      "foreground": "subjects/shiba_inu_147.png",
+      "source": "images/shiba_inu_147.jpg",
+      "sha256": "cc2af51b752cedb1b7f585dbd827f84581c698824dbc2cf63eafc53025b16e79",
+      "trimap": "annotations/trimaps/shiba_inu_147.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_2635.jpg",
+          "sha256": "ac279da3f532791ca90941ffd6c560407363936206ed5858b622514b73688cd1",
+          "natural": "scenes/Residential_2635.png",
+          "matched": "scenes/Residential_2635-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_1245.jpg",
+          "sha256": "71acd4f378714a951e412b995955ca167a90895b1799ac93692f59bd189f9b30",
+          "natural": "scenes/SeaLake_1245.png",
+          "matched": "scenes/SeaLake_1245-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "Bombay_123",
+      "fold": 2,
+      "species": "Cat",
+      "foreground": "subjects/Bombay_123.png",
+      "source": "images/Bombay_123.jpg",
+      "sha256": "2c8e528720d29bd92eb2b195ebda65f76a9c44efec8d58b4c3a31553b38002a3",
+      "trimap": "annotations/trimaps/Bombay_123.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_91.jpg",
+          "sha256": "59fca8d5fbf95107efacf4ef5b57cfea3bdd30cf4a21dd4e6498933fd1a9bdf9",
+          "natural": "scenes/Residential_91.png",
+          "matched": "scenes/Residential_91-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_1578.jpg",
+          "sha256": "d7adf75639f71f1cf61fa5696a2201b705bb505aaeace545ff6e217b361c8b40",
+          "natural": "scenes/SeaLake_1578.png",
+          "matched": "scenes/SeaLake_1578-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "pomeranian_79",
+      "fold": 2,
+      "species": "Dog",
+      "foreground": "subjects/pomeranian_79.png",
+      "source": "images/pomeranian_79.jpg",
+      "sha256": "812d66e01581cb967ad74475f97a7066d60b1cc34c8b88b8bbac974cecb0b755",
+      "trimap": "annotations/trimaps/pomeranian_79.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_1456.jpg",
+          "sha256": "0ab3c53f2fcab464cfbe6100dea2d624ffdee68c6efecd173a3ffcd4ea361ad4",
+          "natural": "scenes/Residential_1456.png",
+          "matched": "scenes/Residential_1456-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_2246.jpg",
+          "sha256": "a8c301731829e4763be90e587cfe204c913d7ba0ac3ceb94b3f9ece89299afaf",
+          "natural": "scenes/SeaLake_2246.png",
+          "matched": "scenes/SeaLake_2246-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "Sphynx_187",
+      "fold": 2,
+      "species": "Cat",
+      "foreground": "subjects/Sphynx_187.png",
+      "source": "images/Sphynx_187.jpg",
+      "sha256": "6b7a5c3e2b6fc59481a3bc0ff6f6cf79f74913117b7719e33b6d8ffe41b914d4",
+      "trimap": "annotations/trimaps/Sphynx_187.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_21.jpg",
+          "sha256": "19636d811e6d559f91d4363354601b8b2b8af0011eeb3d6e06c3b5194168436c",
+          "natural": "scenes/Residential_21.png",
+          "matched": "scenes/Residential_21-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_1121.jpg",
+          "sha256": "4aff4d199b178b5c7b74bd313898f916601c3625f5c6672e7d6de3ae3294a61d",
+          "natural": "scenes/SeaLake_1121.png",
+          "matched": "scenes/SeaLake_1121-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "havanese_193",
+      "fold": 2,
+      "species": "Dog",
+      "foreground": "subjects/havanese_193.png",
+      "source": "images/havanese_193.jpg",
+      "sha256": "7f81676482ef743456d0e856fb1d939c4a4dafc8f72782e93b08e415302e4c10",
+      "trimap": "annotations/trimaps/havanese_193.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_254.jpg",
+          "sha256": "a7a7c18406c4f2a9c5f613a8ce126ccc7547774c0e0a3075e825839091efa7f8",
+          "natural": "scenes/Residential_254.png",
+          "matched": "scenes/Residential_254-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_1433.jpg",
+          "sha256": "1dbbb06b23ca65762192ef631c415dd45b01897e667253e7cf0eeb1ca993f0ce",
+          "natural": "scenes/SeaLake_1433.png",
+          "matched": "scenes/SeaLake_1433-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "Egyptian_Mau_75",
+      "fold": 3,
+      "species": "Cat",
+      "foreground": "subjects/Egyptian_Mau_75.png",
+      "source": "images/Egyptian_Mau_75.jpg",
+      "sha256": "a4d79cfb8cb7c5b6d2a5858006669df84f8ff172956f0a6d6891dc887dbe24e7",
+      "trimap": "annotations/trimaps/Egyptian_Mau_75.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_1953.jpg",
+          "sha256": "e8a1fbf9bd00cc7c600e37262e87812993c3ff6a899273aa664bc5f12f4df95b",
+          "natural": "scenes/Residential_1953.png",
+          "matched": "scenes/Residential_1953-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_1640.jpg",
+          "sha256": "543ec59b61f66d05403bf51108a54643d96906281fbfcfe36438ee0aebdd39ca",
+          "natural": "scenes/SeaLake_1640.png",
+          "matched": "scenes/SeaLake_1640-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "newfoundland_196",
+      "fold": 3,
+      "species": "Dog",
+      "foreground": "subjects/newfoundland_196.png",
+      "source": "images/newfoundland_196.jpg",
+      "sha256": "f2364b6bbbad07f4aaa7ef85531839d7e1dedb6fe139613a632539b550be2e0b",
+      "trimap": "annotations/trimaps/newfoundland_196.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_1379.jpg",
+          "sha256": "489b177566190a3c97c71281f44bf4e3ec40e5589f1a4a6e3ac6d724be4fd9c9",
+          "natural": "scenes/Residential_1379.png",
+          "matched": "scenes/Residential_1379-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_1017.jpg",
+          "sha256": "dce0c30934da741591700b3f5eeae45e71ce3493670600213c95e5103ab3f86e",
+          "natural": "scenes/SeaLake_1017.png",
+          "matched": "scenes/SeaLake_1017-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "Maine_Coon_253",
+      "fold": 3,
+      "species": "Cat",
+      "foreground": "subjects/Maine_Coon_253.png",
+      "source": "images/Maine_Coon_253.jpg",
+      "sha256": "4ae207a8d5f0795dff0cf1a94b59bdd0b5f5d7d2b8ee4f3f22ba62716c910c3e",
+      "trimap": "annotations/trimaps/Maine_Coon_253.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_2163.jpg",
+          "sha256": "0e3a4c8b01fdb21ec009621fa52aa11a44f603b8525d6297a3da7bf6277d02e8",
+          "natural": "scenes/Residential_2163.png",
+          "matched": "scenes/Residential_2163-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_485.jpg",
+          "sha256": "046f68efbd85100e7beb8a69b04f4d93864a11bc9fb100fcb87d763f9b238458",
+          "natural": "scenes/SeaLake_485.png",
+          "matched": "scenes/SeaLake_485-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "english_cocker_spaniel_86",
+      "fold": 3,
+      "species": "Dog",
+      "foreground": "subjects/english_cocker_spaniel_86.png",
+      "source": "images/english_cocker_spaniel_86.jpg",
+      "sha256": "101527e15213cbe1a6b0f3f7c2eeec3e6f98e4baaffcdc4949a2c036c7f57439",
+      "trimap": "annotations/trimaps/english_cocker_spaniel_86.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_1887.jpg",
+          "sha256": "c74d6f3c1a86efe2ceb1d630659167e85256b975e3cb3fa7f74a51ac25823d60",
+          "natural": "scenes/Residential_1887.png",
+          "matched": "scenes/Residential_1887-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_1868.jpg",
+          "sha256": "bd95b8fe0696f722f3f8282e6d108afa4fa73edaf0973994c6d75beac0b1b808",
+          "natural": "scenes/SeaLake_1868.png",
+          "matched": "scenes/SeaLake_1868-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "Russian_Blue_95",
+      "fold": 3,
+      "species": "Cat",
+      "foreground": "subjects/Russian_Blue_95.png",
+      "source": "images/Russian_Blue_95.jpg",
+      "sha256": "cf46f60b6f7f04e0a4ed5a850862e7125639b89ca980ef316dd6a0380ae2a2a5",
+      "trimap": "annotations/trimaps/Russian_Blue_95.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_1789.jpg",
+          "sha256": "04f6acab85d5f0bf332801f20cd5edbd13787e6fb2e86468fa7eb3355511e796",
+          "natural": "scenes/Residential_1789.png",
+          "matched": "scenes/Residential_1789-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_2674.jpg",
+          "sha256": "1d4f6a1ac532809d02545f521e2318a6b5d6a065bf9cf7e8d2e3f6bfa01b6dc0",
+          "natural": "scenes/SeaLake_2674.png",
+          "matched": "scenes/SeaLake_2674-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "japanese_chin_200",
+      "fold": 3,
+      "species": "Dog",
+      "foreground": "subjects/japanese_chin_200.png",
+      "source": "images/japanese_chin_200.jpg",
+      "sha256": "416758b89de945c4b8ce3ed3178cb534bdc8d2ca19592fa83f50c7c7f377f5e2",
+      "trimap": "annotations/trimaps/japanese_chin_200.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_2593.jpg",
+          "sha256": "ec1b9290dea269f00aa4d634b673b66f890c10c707f665b4bfcc66cb4a6087d6",
+          "natural": "scenes/Residential_2593.png",
+          "matched": "scenes/Residential_2593-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_2721.jpg",
+          "sha256": "36ae47098a23987e3a21681db18532fb0e94e3005cad90d0b15a568246c0c56a",
+          "natural": "scenes/SeaLake_2721.png",
+          "matched": "scenes/SeaLake_2721-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "Abyssinian_140",
+      "fold": 3,
+      "species": "Cat",
+      "foreground": "subjects/Abyssinian_140.png",
+      "source": "images/Abyssinian_140.jpg",
+      "sha256": "b5c32925c8e9964a5e5fb3d9fbccb7a70950b94fce33b2fcb63c2246848da362",
+      "trimap": "annotations/trimaps/Abyssinian_140.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_1265.jpg",
+          "sha256": "764695382dfea28f8ccd70d8aa92d1816ee2792eb5f96eabd55a8d2b80ae3527",
+          "natural": "scenes/Residential_1265.png",
+          "matched": "scenes/Residential_1265-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_1988.jpg",
+          "sha256": "ec42e6170a79117738e9d9aef0039dc64bc2788d61f6a5cbb0485bd3dc286d97",
+          "natural": "scenes/SeaLake_1988.png",
+          "matched": "scenes/SeaLake_1988-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "chihuahua_43",
+      "fold": 3,
+      "species": "Dog",
+      "foreground": "subjects/chihuahua_43.png",
+      "source": "images/chihuahua_43.jpg",
+      "sha256": "5835a0988ff833889db1e08f9ae9ad935c12bd83ba2b17a695f15d7fa5d68bd6",
+      "trimap": "annotations/trimaps/chihuahua_43.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_2767.jpg",
+          "sha256": "20cde03b5489c5d74736f5a99e8a7c4d6e94a64ba72b20d25d3709e23b9ade53",
+          "natural": "scenes/Residential_2767.png",
+          "matched": "scenes/Residential_2767-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_1689.jpg",
+          "sha256": "765a9b686db5a29d143b54a6682429fab8c3ef737ba52962beb365f3b9714d6c",
+          "natural": "scenes/SeaLake_1689.png",
+          "matched": "scenes/SeaLake_1689-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "Bengal_56",
+      "fold": 3,
+      "species": "Cat",
+      "foreground": "subjects/Bengal_56.png",
+      "source": "images/Bengal_56.jpg",
+      "sha256": "45aec022e14ce85c4b378b2d36e8a7675f11990492fa2525553d0602705fcf10",
+      "trimap": "annotations/trimaps/Bengal_56.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_1325.jpg",
+          "sha256": "376891a3b0b96c40acceba7b6169f4992a02189823bfa316b68749c31c7c34c6",
+          "natural": "scenes/Residential_1325.png",
+          "matched": "scenes/Residential_1325-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_2198.jpg",
+          "sha256": "3e0f6f504e3e006f5de8f128c96b4f38bb12140b378ddf8c75fcbbc7b0b0fb92",
+          "natural": "scenes/SeaLake_2198.png",
+          "matched": "scenes/SeaLake_2198-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "great_pyrenees_115",
+      "fold": 3,
+      "species": "Dog",
+      "foreground": "subjects/great_pyrenees_115.png",
+      "source": "images/great_pyrenees_115.jpg",
+      "sha256": "b9155649ceb3ae8ee0b62b7351586e2f6473f3831348bcadda85da61b5c1789c",
+      "trimap": "annotations/trimaps/great_pyrenees_115.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_2540.jpg",
+          "sha256": "7a835e28dabdaf25b34f2034d45f7c32ef1560bb5ec47860c0957d77f0f6c40b",
+          "natural": "scenes/Residential_2540.png",
+          "matched": "scenes/Residential_2540-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_1947.jpg",
+          "sha256": "a15662509c07d6c9d1936ff3ac6b376edb272f2d9bcc5ebaca593ce09d50c1ac",
+          "natural": "scenes/SeaLake_1947.png",
+          "matched": "scenes/SeaLake_1947-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "Persian_32",
+      "fold": 3,
+      "species": "Cat",
+      "foreground": "subjects/Persian_32.png",
+      "source": "images/Persian_32.jpg",
+      "sha256": "84f33505b6b1f76973f6e8090a249c448256fc8bb5feb97905bd8e2bbfb19f62",
+      "trimap": "annotations/trimaps/Persian_32.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_2322.jpg",
+          "sha256": "3d14852e3261df5417f64f55d9e22ec7bb10c29ae6fafc78d1cc4dd1ba76fe8b",
+          "natural": "scenes/Residential_2322.png",
+          "matched": "scenes/Residential_2322-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_504.jpg",
+          "sha256": "1f12d3542e7ad5426043a67a05f9c1a4852e183f98246e2833b8dfcabd959bd4",
+          "natural": "scenes/SeaLake_504.png",
+          "matched": "scenes/SeaLake_504-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "samoyed_123",
+      "fold": 3,
+      "species": "Dog",
+      "foreground": "subjects/samoyed_123.png",
+      "source": "images/samoyed_123.jpg",
+      "sha256": "7a22519710d371abb7dd3ee497fb6107a79c16976f4f45856ed0995672c20398",
+      "trimap": "annotations/trimaps/samoyed_123.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_2219.jpg",
+          "sha256": "ad389742110ed4f78b61a91c65e26223c4e8eee7170ff80227e65b1fce42bbab",
+          "natural": "scenes/Residential_2219.png",
+          "matched": "scenes/Residential_2219-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_2354.jpg",
+          "sha256": "9dfb5ab17b59f98aea7b25d6e3ef11fbf44c5095fe820cf3117b8c6c52ab25ad",
+          "natural": "scenes/SeaLake_2354.png",
+          "matched": "scenes/SeaLake_2354-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "British_Shorthair_184",
+      "fold": 4,
+      "species": "Cat",
+      "foreground": "subjects/British_Shorthair_184.png",
+      "source": "images/British_Shorthair_184.jpg",
+      "sha256": "057cb4b63d6a5ee825214c6e339f3135a66be1b17e191a1e2c23c0a6b8bd2505",
+      "trimap": "annotations/trimaps/British_Shorthair_184.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_1446.jpg",
+          "sha256": "3301467cea88c8533fd889d72d86855bd60bd01e3381b239d00422e3f13e0095",
+          "natural": "scenes/Residential_1446.png",
+          "matched": "scenes/Residential_1446-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_2392.jpg",
+          "sha256": "e6fdb8a90b71a51c40c48c6e972f38d9c2037061ca88916c7a68b88f6299832d",
+          "natural": "scenes/SeaLake_2392.png",
+          "matched": "scenes/SeaLake_2392-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "american_bulldog_13",
+      "fold": 4,
+      "species": "Dog",
+      "foreground": "subjects/american_bulldog_13.png",
+      "source": "images/american_bulldog_13.jpg",
+      "sha256": "b56b6a094051cc7d1bc5bf4b70b18c5bb19960d0ff5e7e0f69c862a14f850d24",
+      "trimap": "annotations/trimaps/american_bulldog_13.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_1963.jpg",
+          "sha256": "bbee2d830a68050381197cb973401493abcce46cf823f9cc6c64ab35622bfb45",
+          "natural": "scenes/Residential_1963.png",
+          "matched": "scenes/Residential_1963-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_2671.jpg",
+          "sha256": "14eb2e7f3a996c92cdd304d0b71d35dfe87565e6a706f7ee0be37026839fa00d",
+          "natural": "scenes/SeaLake_2671.png",
+          "matched": "scenes/SeaLake_2671-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "Birman_124",
+      "fold": 4,
+      "species": "Cat",
+      "foreground": "subjects/Birman_124.png",
+      "source": "images/Birman_124.jpg",
+      "sha256": "bb3ec6f051cecad8cba699695e304972c221326372182058d9af6566df991653",
+      "trimap": "annotations/trimaps/Birman_124.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_1465.jpg",
+          "sha256": "4f57af1f3c654b51ac95834e7af5f40f168a92bedf3c728b1cc08b56d58d0ab8",
+          "natural": "scenes/Residential_1465.png",
+          "matched": "scenes/Residential_1465-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_2951.jpg",
+          "sha256": "7052126b6dd581bd24202dce4999d40798731e1d485bd9da7074fd6c4c10c596",
+          "natural": "scenes/SeaLake_2951.png",
+          "matched": "scenes/SeaLake_2951-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "yorkshire_terrier_2",
+      "fold": 4,
+      "species": "Dog",
+      "foreground": "subjects/yorkshire_terrier_2.png",
+      "source": "images/yorkshire_terrier_2.jpg",
+      "sha256": "0ff6c85189fefa0e5eb05050ff17945b547df8e7808c32d981eafe40dcacc3e0",
+      "trimap": "annotations/trimaps/yorkshire_terrier_2.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_920.jpg",
+          "sha256": "c5e5af70c2d7d918eb3f083bb51d16aa2139f447c2ffac51e73ec5d4311766ff",
+          "natural": "scenes/Residential_920.png",
+          "matched": "scenes/Residential_920-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_2748.jpg",
+          "sha256": "5cb65c87e0ec621dbf6f5ab6bd5a60ea85297f50e53a55b4875a1b0e0faabb2c",
+          "natural": "scenes/SeaLake_2748.png",
+          "matched": "scenes/SeaLake_2748-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "Ragdoll_184",
+      "fold": 4,
+      "species": "Cat",
+      "foreground": "subjects/Ragdoll_184.png",
+      "source": "images/Ragdoll_184.jpg",
+      "sha256": "68b0de5f51019d7ea06e6d254ac5022135db3c2be55f91a1396c6b46ab54f244",
+      "trimap": "annotations/trimaps/Ragdoll_184.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_2768.jpg",
+          "sha256": "0590ba202ccd12582422f072e2925982f7005a0c5d6b2eb00d53829afa6533aa",
+          "natural": "scenes/Residential_2768.png",
+          "matched": "scenes/Residential_2768-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_245.jpg",
+          "sha256": "9d26ffd599fa914b63bb33b607278563f80b126f90e5fb7c7117352fbbd7f118",
+          "natural": "scenes/SeaLake_245.png",
+          "matched": "scenes/SeaLake_245-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "german_shorthaired_66",
+      "fold": 4,
+      "species": "Dog",
+      "foreground": "subjects/german_shorthaired_66.png",
+      "source": "images/german_shorthaired_66.jpg",
+      "sha256": "a4a4e87d77452f8953e5acc8aebf0364af7d36be44dcce13198b4b5bbcb0dd3b",
+      "trimap": "annotations/trimaps/german_shorthaired_66.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_1323.jpg",
+          "sha256": "67a76dc3604bd058525a8c3e268a6c87816e9057f482b88d6dcdd0dd92d16237",
+          "natural": "scenes/Residential_1323.png",
+          "matched": "scenes/Residential_1323-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_2592.jpg",
+          "sha256": "2addd21e4dfe4ea67112ed89031c18fe390274c5873ebe3ace2ef54c7d5b9c3e",
+          "natural": "scenes/SeaLake_2592.png",
+          "matched": "scenes/SeaLake_2592-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "Siamese_238",
+      "fold": 4,
+      "species": "Cat",
+      "foreground": "subjects/Siamese_238.png",
+      "source": "images/Siamese_238.jpg",
+      "sha256": "77ff2fb9e20721d7452d94406faf55ea5e043d62e1d4de3ab02f069fc7296a37",
+      "trimap": "annotations/trimaps/Siamese_238.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_2951.jpg",
+          "sha256": "8bed525b6fe8fc9ba8abd2343ae1903eef62ae1553200426c08360ff1f5cd8ea",
+          "natural": "scenes/Residential_2951.png",
+          "matched": "scenes/Residential_2951-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_2407.jpg",
+          "sha256": "6a292f20d19a5017e135d2ed47b8d13fbc29778891f1f7cf72b96cab359b0871",
+          "natural": "scenes/SeaLake_2407.png",
+          "matched": "scenes/SeaLake_2407-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "boxer_28",
+      "fold": 4,
+      "species": "Dog",
+      "foreground": "subjects/boxer_28.png",
+      "source": "images/boxer_28.jpg",
+      "sha256": "d4fd279c70bb7226b73d10dc7c0f7726ba2c086f90d5067409df856479e94b1d",
+      "trimap": "annotations/trimaps/boxer_28.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_1356.jpg",
+          "sha256": "d5440571be6cd9635f03059ea40f8aaea88be368377cb6762b562e1ce92594c2",
+          "natural": "scenes/Residential_1356.png",
+          "matched": "scenes/Residential_1356-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_446.jpg",
+          "sha256": "5165ab5f7599696f80137260cf4578a5dc741ff51260d67be18a74368d2b1b1f",
+          "natural": "scenes/SeaLake_446.png",
+          "matched": "scenes/SeaLake_446-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "Bombay_71",
+      "fold": 4,
+      "species": "Cat",
+      "foreground": "subjects/Bombay_71.png",
+      "source": "images/Bombay_71.jpg",
+      "sha256": "2209ee7f9319fae7319fa3afada2a67c4ab6ad8e8409ac01881e0d97e246bddb",
+      "trimap": "annotations/trimaps/Bombay_71.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_2578.jpg",
+          "sha256": "a56b867eeb0104caefb261295ddd06df55197f0194288779865023ae5e928915",
+          "natural": "scenes/Residential_2578.png",
+          "matched": "scenes/Residential_2578-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_137.jpg",
+          "sha256": "ed69d08d85818c2c613710bc31c464e046ea6e6915b31694a978e2181ab398b8",
+          "natural": "scenes/SeaLake_137.png",
+          "matched": "scenes/SeaLake_137-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "scottish_terrier_86",
+      "fold": 4,
+      "species": "Dog",
+      "foreground": "subjects/scottish_terrier_86.png",
+      "source": "images/scottish_terrier_86.jpg",
+      "sha256": "46558354d48085de7c8a0cd75528e35e36208e00c4b6c0751b5048bb91bec5a2",
+      "trimap": "annotations/trimaps/scottish_terrier_86.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_2297.jpg",
+          "sha256": "387c0a3bb167ed85dcfef2853f7c79e6f0730444f28dd5332c6ae1880bb43527",
+          "natural": "scenes/Residential_2297.png",
+          "matched": "scenes/Residential_2297-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_385.jpg",
+          "sha256": "9cc9185b60cf6650ab958c5ca590b178076c8e34035eba0eeca40f91247b2c91",
+          "natural": "scenes/SeaLake_385.png",
+          "matched": "scenes/SeaLake_385-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "Sphynx_29",
+      "fold": 4,
+      "species": "Cat",
+      "foreground": "subjects/Sphynx_29.png",
+      "source": "images/Sphynx_29.jpg",
+      "sha256": "4cc0faed322a80821c2bc4e0d0e07cf07c24a90e9a03b348c296a970e66cfcdd",
+      "trimap": "annotations/trimaps/Sphynx_29.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_848.jpg",
+          "sha256": "f1f0d1049572f72a158f24d0384243a569f8521ffa48040c6d9e5e3970c5d8e3",
+          "natural": "scenes/Residential_848.png",
+          "matched": "scenes/Residential_848-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_1788.jpg",
+          "sha256": "5742f64b97efbf6e23258ba73d444dafa5e28b43bc09ea111b338f38bc6eeb3c",
+          "natural": "scenes/SeaLake_1788.png",
+          "matched": "scenes/SeaLake_1788-matched.png"
+        }
+      ]
+    },
+    {
+      "id": "miniature_pinscher_65",
+      "fold": 4,
+      "species": "Dog",
+      "foreground": "subjects/miniature_pinscher_65.png",
+      "source": "images/miniature_pinscher_65.jpg",
+      "sha256": "37984d4dabec226608249f9e01efc98dd0e1a195661b85ada458f8af511ff36c",
+      "trimap": "annotations/trimaps/miniature_pinscher_65.png",
+      "scenes": [
+        {
+          "label": "Residential",
+          "source": "EuroSAT_RGB/Residential/Residential_2502.jpg",
+          "sha256": "157bd2ba9747ae57c310e4f3d7f0a43e5d6daa756d0c456435aae8df5076b411",
+          "natural": "scenes/Residential_2502.png",
+          "matched": "scenes/Residential_2502-matched.png"
+        },
+        {
+          "label": "SeaLake",
+          "source": "EuroSAT_RGB/SeaLake/SeaLake_333.jpg",
+          "sha256": "f84a774209d396001abb2cadf924910ac53e62b6bd540fa9daa6654b670a92be",
+          "natural": "scenes/SeaLake_333.png",
+          "matched": "scenes/SeaLake_333-matched.png"
+        }
+      ]
+    }
+  ]
+}

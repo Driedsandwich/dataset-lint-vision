@@ -1,0 +1,419 @@
+{
+  "headless": true,
+  "pagesPath": "/dataset-lint-vision/",
+  "isolationHeaders": false,
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "initial": {
+        "violations": 0,
+        "manualReview": []
+      },
+      "example": {
+        "violations": 0,
+        "manualReview": []
+      },
+      "keyboard": [
+        "tab and visible focus",
+        "select all sample datasets",
+        "open both examples",
+        "close with Escape and Enter",
+        "restore focus",
+        "toggle local folder instructions"
+      ],
+      "benchmark": {
+        "seconds": 204.08,
+        "modelSeconds": 4.4395,
+        "images": [
+          120,
+          120,
+          120
+        ],
+        "unchanged": true,
+        "keyboard": [
+          "start",
+          "cancel",
+          "restart",
+          "export JSON",
+          "show held-out folds"
+        ],
+        "violations": 0,
+        "manualReview": []
+      }
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "initial": {
+        "violations": 0,
+        "manualReview": []
+      },
+      "example": {
+        "violations": 0,
+        "manualReview": []
+      },
+      "keyboard": [
+        "tab and visible focus",
+        "select all sample datasets",
+        "open both examples",
+        "close with Escape and Enter",
+        "restore focus",
+        "toggle local folder instructions"
+      ],
+      "benchmark": {
+        "seconds": 227.6325,
+        "modelSeconds": 3.4256999999880793,
+        "images": [
+          120,
+          120,
+          120
+        ],
+        "unchanged": true,
+        "keyboard": [
+          "start",
+          "cancel",
+          "restart",
+          "export JSON",
+          "show held-out folds"
+        ],
+        "violations": 0,
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    }
+  },
+  "blocked": [],
+  "networkErrors": [],
+  "pageErrors": [],
+  "modelResponses": [
+    {
+      "path": "/dataset-lint-vision/models/Xenova/clip-vit-base-patch32/onnx/vision_model_quantized.onnx",
+      "status": 200,
+      "bytes": 89117001
+    },
+    {
+      "path": "/dataset-lint-vision/models/Xenova/clip-vit-base-patch32/onnx/vision_model_quantized.onnx",
+      "status": 200,
+      "bytes": 89117001
+    },
+    {
+      "path": "/dataset-lint-vision/models/Xenova/clip-vit-base-patch32/onnx/vision_model_quantized.onnx",
+      "status": 200,
+      "bytes": 89117001
+    }
+  ],
+  "chromium": "156.0.8078.4",
+  "contrast": {
+    "colors": {
+      "ink": "#352b76",
+      "muted": "#524765",
+      "paper": "#fffcf7",
+      "surface": "#eae5f7",
+      "surface-hover": "#e3dbf2",
+      "banner": "#f7e7a8",
+      "focus": "#60429a",
+      "control-line": "#756681",
+      "line": "#b8adc5"
+    },
+    "text": {
+      "minimum": 6.924332502354843,
+      "threshold": 4.5,
+      "checks": [
+        {
+          "foreground": "ink",
+          "background": "paper",
+          "ratio": 11.66841412118597
+        },
+        {
+          "foreground": "muted",
+          "background": "paper",
+          "ratio": 8.382111527222492
+        },
+        {
+          "foreground": "ink",
+          "background": "surface",
+          "ratio": 9.695201077286963
+        },
+        {
+          "foreground": "muted",
+          "background": "surface",
+          "ratio": 6.964635970634124
+        },
+        {
+          "foreground": "ink",
+          "background": "surface-hover",
+          "ratio": 8.917083077413531
+        },
+        {
+          "foreground": "ink",
+          "background": "banner",
+          "ratio": 9.63909617378199
+        },
+        {
+          "foreground": "muted",
+          "background": "banner",
+          "ratio": 6.924332502354843
+        },
+        {
+          "foreground": "paper",
+          "background": "ink",
+          "ratio": 11.66841412118597
+        },
+        {
+          "foreground": "paper",
+          "background": "muted",
+          "ratio": 8.382111527222492
+        }
+      ]
+    },
+    "controls": {
+      "minimum": 3.9459585842821134,
+      "threshold": 3,
+      "checks": [
+        {
+          "foreground": "control-line",
+          "background": "paper",
+          "ratio": 5.163468644031918
+        },
+        {
+          "foreground": "control-line",
+          "background": "banner",
+          "ratio": 4.265461470017884
+        },
+        {
+          "foreground": "control-line",
+          "background": "surface",
+          "ratio": 4.29028882933301
+        },
+        {
+          "foreground": "control-line",
+          "background": "surface-hover",
+          "ratio": 3.9459585842821134
+        },
+        {
+          "foreground": "focus",
+          "background": "paper",
+          "ratio": 7.479864098401942
+        },
+        {
+          "foreground": "focus",
+          "background": "banner",
+          "ratio": 6.178999876290586
+        },
+        {
+          "foreground": "focus",
+          "background": "surface",
+          "ratio": 6.2149650939382175
+        }
+      ]
+    },
+    "mobileHeldOutTable": {
+      "input": "Recorded benchmark replay in the browser for accessibility inspection",
+      "axe": {
+        "violations": 0,
+        "incomplete": [
+          {
+            "target": [
+              "details[open=\"\"] > .fold-table[role=\"region\"] > table > thead > tr > th:nth-child(5)"
+            ],
+            "reasons": [
+              {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "bold",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              }
+            ]
+          },
+          {
+            "target": [
+              "details[open=\"\"] > .fold-table[role=\"region\"] > table > thead > tr > th:nth-child(6)"
+            ],
+            "reasons": [
+              {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "bold",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              }
+            ]
+          },
+          {
+            "target": [
+              "details[open=\"\"] > .fold-table[role=\"region\"] > table > thead > tr > th:nth-child(7)"
+            ],
+            "reasons": [
+              {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "bold",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              }
+            ]
+          },
+          {
+            "target": [
+              "details[open=\"\"] > .fold-table[role=\"region\"] > table > tbody > tr:nth-child(1) > td:nth-child(6)"
+            ],
+            "reasons": [
+              {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              }
+            ]
+          },
+          {
+            "target": [
+              "details[open=\"\"] > .fold-table[role=\"region\"] > table > tbody > tr:nth-child(1) > td:nth-child(7)"
+            ],
+            "reasons": [
+              {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              }
+            ]
+          },
+          {
+            "target": [
+              "details[open=\"\"] > .fold-table[role=\"region\"] > table > tbody > tr:nth-child(2) > td:nth-child(6)"
+            ],
+            "reasons": [
+              {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              }
+            ]
+          },
+          {
+            "target": [
+              "details[open=\"\"] > .fold-table[role=\"region\"] > table > tbody > tr:nth-child(2) > td:nth-child(7)"
+            ],
+            "reasons": [
+              {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              }
+            ]
+          },
+          {
+            "target": [
+              "details[open=\"\"] > .fold-table[role=\"region\"] > table > tbody > tr:nth-child(3) > td:nth-child(6)"
+            ],
+            "reasons": [
+              {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              }
+            ]
+          },
+          {
+            "target": [
+              "details[open=\"\"] > .fold-table[role=\"region\"] > table > tbody > tr:nth-child(3) > td:nth-child(7)"
+            ],
+            "reasons": [
+              {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              }
+            ]
+          },
+          {
+            "target": [
+              "details[open=\"\"] > .fold-table[role=\"region\"] > table > tbody > tr:nth-child(4) > td:nth-child(6)"
+            ],
+            "reasons": [
+              {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              }
+            ]
+          },
+          {
+            "target": [
+              "details[open=\"\"] > .fold-table[role=\"region\"] > table > tbody > tr:nth-child(4) > td:nth-child(7)"
+            ],
+            "reasons": [
+              {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              }
+            ]
+          },
+          {
+            "target": [
+              "details[open=\"\"] > .fold-table[role=\"region\"] > table > tbody > tr:nth-child(5) > td:nth-child(6)"
+            ],
+            "reasons": [
+              {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              }
+            ]
+          },
+          {
+            "target": [
+              "details[open=\"\"] > .fold-table[role=\"region\"] > table > tbody > tr:nth-child(5) > td:nth-child(7)"
+            ],
+            "reasons": [
+              {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              }
+            ]
+          }
+        ]
+      },
+      "tableCellCount": 42,
+      "minimum": 11.66841412118597,
+      "keyboardScrolled": true,
+      "scrollWidth": 534,
+      "clientWidth": 324
+    }
+  },
+  "local": {
+    "images": 4,
+    "folds": 2,
+    "seconds": 17.462300000011922,
+    "keyboardOpenedChooser": true,
+    "exportMatches": true
+  },
+  "allowedReads": {
+    "count": 686,
+    "uniquePaths": 316
+  }
+}

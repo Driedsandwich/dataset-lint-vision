@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; connect-src 'self'; img-src 'self' blob: data:; style-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Dataset Lint Vision</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app/main.mjs"></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="masthead">
+      <div class="brand"><span class="brand-mark" aria-hidden="true"></span>Dataset Lint Vision</div>
+      <div class="masthead-actions">
+        <span class="model">CLIP ViT-B/32</span>
+        <button type="button" id="folder-button" class="button outline">Audit a local folder</button>
+        <input type="file" id="folder" webkitdirectory multiple hidden>
+      </div>
+    </header>
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <h1 id="page-title">Compare backgrounds</h1>
+        <div class="controls">
+          <label for="dataset">Sample dataset</label>
+          <div class="select-wrap">
+            <select id="dataset">
+              <option value="matched" selected>Color-matched shortcut</option>
+              <option value="healthy">Healthy control</option>
+              <option value="natural">Original-color shortcut</option>
+              <option value="local" hidden disabled>Local dataset</option>
+            </select>
+          </div>
+          <button type="button" id="run" class="button primary" aria-describedby="start-hint">Run benchmark <span class="arrow" aria-hidden="true"></span></button>
+        </div>
+        <div class="intro-notes">
+          <p id="start-hint">Start with <strong>Run benchmark</strong>, or open an example below.</p>
+          <p>Runs in your browser. No sign-up, no key — your data never leaves your device.</p>
+        </div>
+      </section>
+
+      <p id="audit-announcement" class="visually-hidden" role="status" aria-atomic="true"></p>
+      <section id="run-status" class="status-panel" aria-label="Audit progress" hidden>
+        <div class="status-line">
+          <span id="status"></span>
+          <button type="button" id="cancel" class="button outline" hidden>Cancel audit</button>
+        </div>
+        <progress id="progress" aria-label="Images audited" hidden></progress>
+      </section>
+
+      <section id="comparison" aria-label="Background comparison">
+        <section id="example" class="example-banner" aria-labelledby="example-title" hidden>
+          <div class="example-copy">
+            <h2 id="example-title">Background shortcut detected</h2>
+            <p id="example-description"></p>
+            <p id="expected" class="expected"></p>
+          </div>
+          <button type="button" id="close-example" class="button outline"><span class="close-mark" aria-hidden="true"></span> Close example</button>
+        </section>
+
+        <div class="comparison-meta">
+          <p id="metric-definition"><strong>Held-out balanced accuracy</strong> <span>Average of the correct rates for each label on test images.</span></p>
+          <p id="score-source" class="score-source">Loading recorded benchmark…</p>
+        </div>
+        <div id="image-grid" class="comparison-grid" aria-describedby="metric-definition" aria-busy="true">
+          <figure class="comparison-card">
+            <figcaption class="view-title">
+              <h2>Original background</h2>
+              <p>Keep the image as it was.</p>
+            </figcaption>
+            <p class="score" id="original-score">—</p>
+            <div class="preview">
+              <canvas id="original" width="224" height="224" role="img" aria-label="Held-out image with its original background"></canvas>
+            </div>
+            <div class="prediction"><p id="original-prediction"></p><p id="original-verdict" class="verdict" hidden></p></div>
+          </figure>
+          <figure class="comparison-card">
+            <figcaption class="view-title">
+              <h2>Background hidden</h2>
+              <p>Replace the background with flat gray.</p>
+            </figcaption>
+            <p class="score" id="hidden-score">—</p>
+            <div class="preview">
+              <canvas id="hidden" width="224" height="224" role="img" aria-label="The same subject with its background replaced by flat gray"></canvas>
+            </div>
+            <div class="prediction"><p id="hidden-prediction"></p><p id="hidden-verdict" class="verdict" hidden></p></div>
+          </figure>
+          <figure class="comparison-card">
+            <figcaption class="view-title">
+              <h2>Background swapped</h2>
+              <p>Put the same subject on a different scene.</p>
+            </figcaption>
+            <p class="score" id="swapped-score">—</p>
+            <div class="preview">
+              <canvas id="swapped" width="224" height="224" role="img" aria-label="The same subject composited onto a different scene"></canvas>
+            </div>
+            <div class="prediction"><p id="swapped-prediction"></p><p id="swapped-verdict" class="verdict" hidden></p></div>
+          </figure>
+        </div>
+        <div id="presets" class="sample-cards">
+          <article id="shortcut-card" class="sample-card" data-current="true">
+            <div><h2 id="shortcut-title">Color-matched shortcut</h2><p id="shortcut-status"></p></div>
+            <button type="button" id="shortcut-example" class="button primary" aria-expanded="false" aria-controls="example" aria-label="View example for Color-matched shortcut" disabled>View example <span class="arrow" aria-hidden="true"></span></button>
+          </article>
+          <article id="healthy-card" class="sample-card">
+            <div><h2>Healthy control</h2><p id="healthy-status"></p></div>
+            <button type="button" id="healthy-example" class="button outline" aria-expanded="false" aria-controls="example" aria-label="View example for Healthy control" disabled>View example <span class="arrow" aria-hidden="true"></span></button>
+          </article>
+        </div>
+      </section>
+
+      <section id="results" class="results" aria-labelledby="results-title" hidden>
+        <div class="results-head">
+          <div><h2 id="results-title">Audit results</h2><p id="results-caption"></p></div>
+          <button type="button" id="export" class="button outline">Download JSON</button>
+        </div>
+        <div id="result-cards"></div>
+      </section>
+    </main>
+    <footer class="footer">
+      <details>
+        <summary>Benchmark method</summary>
+        <p>CLIP ViT-B/32 encodes each image. A classifier learns from the other folds’ original images and then scores the three views of the held-out fold. The displayed accuracy gives each label equal weight, then averages across folds.</p>
+        <p>A fold is flagged if the original score is at least 20 percentage points above chance and drops by at least 20 points when the background is hidden. The swap score is a second comparison. No warning means no folds met the warning rule.</p>
+        <p>Previews use grayscale. The benchmark still uses the original input pixels.</p>
+      </details>
+      <details id="local-format">
+        <summary>Local folder format</summary>
+        <p>Add a <code>manifest.json</code> and one aligned black-and-white PNG mask per image. White marks the subject and black marks the background. Include two or more labels and folds, with every label in each fold. Keep related photos in the same fold using <code>group</code>.</p>
+        <pre>{"name":"My dataset","items":[
+  {"image":"a.jpg","mask":"a.png","label":"cat","fold":0},
+  {"image":"b.jpg","mask":"b.png","label":"dog","fold":0},
+  {"image":"c.jpg","mask":"c.png","label":"cat","fold":1},
+  {"image":"d.jpg","mask":"d.png","label":"dog","fold":1}
+]}</pre>
+      </details>
+      <a href="./data/ATTRIBUTION.txt">Sources and licenses</a>
+    </footer>
+  </div>
+</body>
+</html>
