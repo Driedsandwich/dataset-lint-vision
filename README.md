@@ -48,7 +48,7 @@ All 686 observed browser requests in the non-isolated check stayed within the pr
 - **Transformers.js 3.8.1** (Apache 2.0) and **ONNX Runtime Web** (MIT). [Transformers.js license](vendor/LICENSE) · [ONNX Runtime license](vendor/ONNX-Runtime-LICENSE.txt) · [Third-party notices](vendor/ONNX-Runtime-ThirdPartyNotices.txt)
 - **Verification dependencies** are Playwright (Apache 2.0) and axe-core (MPL 2.0). [Dependency lockfile](package-lock.json)
 
-Contains modified Copernicus Sentinel data (year of acquisition as given by the EuroSAT authors)
+Contains modified Copernicus Sentinel data. The EuroSAT authors do not state the acquisition year. Their images come from Sentinel-2A, which launched in June 2015, and the dataset was first released in 2017.
 
 License: to be added
 
@@ -57,6 +57,7 @@ License: to be added
 This project was built with AI tools. The AI-generated parts are:
 - Code, evaluation scripts, browser checks and this README: written by OpenAI Codex (GPT-6.2 Sol) running as a coding agent.
 - Planning, the design of the tests against non-AI baselines, and review of the results: Claude (Anthropic) agents.
+- Interface mock-ups used to choose the layout and colours: generated with Codex's image tool.
 - The project idea was chosen from candidates proposed by several AI models (Claude, GPT, Grok and Gemini) and ranked against the hackathon's published judging criteria.
 
 Pre-existing components are the models, datasets and libraries listed under Sources and licenses. Everything else in this repository was written during AI OpenBuild, starting on 30 November 2026.
