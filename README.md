@@ -8,7 +8,7 @@ Use a probe on CLIP image embeddings to check whether backgrounds alone can pred
 2. Under **Color-matched shortcut**, select **View example**.
 3. Compare the expected label with the probe's held-out predictions for the original image, the image with a flat gray background, and the image with a swapped background.
 
-Select **Run benchmark** to recompute all three presets in the browser. The first run loads the 89.1 MB CLIP vision model. Recorded first runs without cross-origin isolation took **204 s** at desktop width and **228 s** at emulated mobile width. On GitHub Pages, expect about **3–4 minutes**. Open **View held-out folds** under **Audit results**, or select **Download JSON** to save the report. [Timing evidence](evidence/readme-verification.md)
+Select **Run benchmark** to recompute all three presets in the browser. The first run loads the 89.1 MB CLIP vision model. On the public GitHub Pages site, the first full run took **132 s** at desktop width and **157 s** at emulated mobile width, and a second run that reused the loaded model took **85 s**. [Live check](evidence/live-pages-check.md) Open **View held-out folds** under **Audit results**, or select **Download JSON** to save the report. [Timing evidence](evidence/readme-verification.md)
 
 For your own images, open **Local folder format** in the footer, then select **Audit a local folder**. Include a root `manifest.json` and one aligned black-and-white PNG mask per image. White marks the subject. Provide 4–250 labeled images, at least two folds, and all labels in every fold. Use `group` to keep related images in the same fold.
 
@@ -35,10 +35,10 @@ All 686 observed browser requests in the non-isolated check stayed within the pr
 
 ## Limitations
 
-- The primary comparison covers ten sample fold decisions across five healthy and five color-matched shortcut folds. The CLIP probe made **10/10** correct warning or clear decisions, and the non-AI color baseline made **4/10**. The baseline missed all five color-matched shortcut folds and raised a false warning on one healthy fold. Performance beyond these samples is unverified.
+- The primary comparison covers ten sample fold decisions across five healthy and five color-matched shortcut folds. The CLIP probe made **10/10** correct warning or clear decisions, and the non-AI color baseline made **4/10**. The baseline missed all five color-matched shortcut folds and raised a false warning on one healthy fold. The comparison covers these ten decisions; results on other collections depend on their images, masks and grouping.
 - The benchmark uses deliberately composited pets, two scene types, precise masks, and overlapping training partitions. A clear result means no fold met the warning rule. Local audit quality depends on aligned masks and appropriate grouping. Swapped backgrounds can show visible fill artifacts.
 - This is a research prototype for auditing image collections. Use English labels. Do not use it with human faces, images of people, or for surveillance. [OpenAI CLIP model card](https://github.com/openai/CLIP/blob/main/model-card.md)
-- Runtime and memory use depend on the browser, device, and connection. The app uses WebAssembly SIMD, OffscreenCanvas, and `Map.groupBy`. Browser verification used headless Chromium on localhost at the repository subpath. The live GitHub Pages site, physical phones, other browsers, and screen readers remain unverified.
+- Runtime and memory use depend on the browser, device, and connection. The app uses WebAssembly SIMD, OffscreenCanvas, and `Map.groupBy`. Browser checks used headless Chromium, first on localhost at the repository subpath and then on the public GitHub Pages site on 1 December 2026. On the public site, the example, the benchmark, the fold tables and the JSON export completed at desktop and mobile sizes with no console errors or failed requests. Physical phones, other browsers and screen readers were outside the tested set. [Live check](evidence/live-pages-check.md)
 
 ## Sources and licenses
 
