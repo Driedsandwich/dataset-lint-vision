@@ -50,7 +50,7 @@ All 686 observed browser requests in the non-isolated check stayed within the pr
 
 Contains modified Copernicus Sentinel data. The EuroSAT authors do not state the acquisition year. Their images come from Sentinel-2A, which launched in June 2015, and the dataset was first released in 2017.
 
-License: to be added
+License: [MIT](LICENSE) for the code and text written for this project. The models, datasets, libraries and other third-party material listed above, including copies and images made from them in this repository, keep their own terms.
 
 ## Built with AI
 
